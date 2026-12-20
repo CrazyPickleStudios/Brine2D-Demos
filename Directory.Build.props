@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <!-- Run the .editorconfig code style rules during build -->
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <!-- Needed for unused usings (IDE0005) to be reported during build -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+</Project>

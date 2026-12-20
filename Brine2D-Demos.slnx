@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SpaceRocks/SpaceRocks.csproj" />
+  <Project Path="BrickBreaker/BrickBreaker.csproj" />
+  <Project Path="Snake/Snake.csproj" />
+  <Project Path="SpaceShooter/SpaceShooter.csproj" />
+</Solution>

@@ -1,0 +1,17 @@
+root = true
+
+[*.cs]
+# Always require braces, even for one-line bodies
+csharp_prefer_braces = true:error
+dotnet_diagnostic.IDE0011.severity = error
+
+# Unused code
+dotnet_diagnostic.IDE0005.severity = warning # using directives
+dotnet_diagnostic.IDE0051.severity = warning # private members never used
+dotnet_diagnostic.IDE0052.severity = warning # private members written but never read
+dotnet_diagnostic.IDE0059.severity = warning # values assigned but never used
+dotnet_diagnostic.IDE0060.severity = warning # parameters never used
+
+# Missing or partial XML doc comments: off (see GenerateDocumentationFile in Directory.Build.props)
+dotnet_diagnostic.CS1591.severity = none
+dotnet_diagnostic.CS1573.severity = none
